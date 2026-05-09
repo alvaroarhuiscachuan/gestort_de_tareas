@@ -1,0 +1,44 @@
+/* Limitamos el ancho en pantallas gigantes para que no se vea desproporcionado */
+.max-w-custom {
+    max-width: 900px;
+}
+
+/* Transición suave para el modo oscuro */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Estilos para las tareas */
+.task-item {
+    transition: all 0.2s ease;
+    border-left: 5px solid transparent;
+}
+
+.task-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.075);
+}
+
+/* Colores de borde izquierdo según prioridad */
+.task-item.priority-Alta { border-left-color: #dc3545; } /* Danger */
+.task-item.priority-Media { border-left-color: #ffc107; } /* Warning */
+.task-item.priority-Baja { border-left-color: #0d6efd; } /* Primary */
+
+/* Estilos para tarea completada */
+.task-completed .task-text {
+    text-decoration: line-through;
+    color: #6c757d; /* text-muted */
+}
+.task-completed {
+    opacity: 0.7;
+    background-color: var(--bs-tertiary-bg);
+}
+
+/* Ocultar elementos visualmente para lógica JS */
+.d-none-custom {
+    display: none !important;
+}
